@@ -120,7 +120,7 @@ Your website has excellent technical SEO fundamentals (fast loading, mobile-frie
 |-----------|----------|---------------------------|---------------------|---------------------|
 | **Multi-State Coverage** | ✅ 13 states | ❌ Single state | ❌ Single state | ✅ 20+ states |
 | **Mobile App** | ✅ iOS (Android coming) | ❌ Web only | ✅ iOS only | ❌ Desktop only |
-| **PDF Export** | ✅ Court-ready | ❌ Manual fill | ⚠️ Basic | ✅ Professional |
+| **PDF Export** | ✅ Filled worksheet | ❌ Manual fill | ⚠️ Basic | ✅ Professional |
 | **Pricing** | $7.99/mo | Free | Free-$5/mo | $100-300/mo |
 | **Privacy** | ✅ Local storage | ⚠️ Unknown | ⚠️ Unknown | ❌ Cloud storage |
 | **User Experience** | ✅ Modern | ❌ Dated | ⚠️ Varies | ❌ Clunky |
@@ -148,7 +148,7 @@ Your website has excellent technical SEO fundamentals (fast loading, mobile-frie
 |------|-------|----------|-----------------|
 | Homepage | Title tag not optimized | 🟡 High | Change to "Juno Child Support Calculator - 13 States \| iOS App" |
 | Homepage | Meta description mentions "Web" | 🟡 High | Update to focus on iOS app, remove web app mention |
-| Homepage | Keywords meta tag outdated | 🟡 Medium | Remove "all 51 states" (you have 13), add "Juno" |
+| Homepage | Keywords meta tag outdated | 🟡 Medium | Remove the outdated 51-state claim (you have 13), add "Juno" |
 | Homepage | Schema markup shows "iOS, Android, Web" | 🟡 Medium | Update to "iOS" only (Android coming soon) |
 | Homepage | Download link goes to generic URL | 🟡 Medium | Use full App Store URL: `https://apps.apple.com/us/app/juno-child-support-calculator/id6754177009` |
 
@@ -188,7 +188,7 @@ Every competitor ranks for "[state] child support calculator" because they have 
 13. `/montana-child-support-calculator/`
 
 **Each page should include**:
-- H1: "[State] Child Support Calculator - Court-Ready PDFs"
+- H1: "[State] Child Support Calculator - Guideline Worksheets"
 - State-specific information (guidelines, custody types supported)
 - "Download for iOS" CTA button
 - FAQ section with state-specific questions
@@ -212,7 +212,7 @@ Target: "child support calculator for attorneys", "family law software", "profes
 
 **Create**: `/for-attorneys/` page highlighting:
 - Time savings (30+ minutes per case)
-- Professional PDF output accepted by courts
+- Filled guideline worksheet PDFs (editable, lock for filing)
 - Multi-state coverage for firms with regional practice
 - Testimonials from attorneys (collect these!)
 

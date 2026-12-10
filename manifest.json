@@ -1,7 +1,7 @@
 {
   "name": "Child Support Calculator",
   "short_name": "CS Calc",
-  "description": "Professional child support calculations for all 51 states",
+  "description": "Child support calculations and guideline worksheets for 13 states",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
