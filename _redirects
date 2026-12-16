@@ -1,0 +1,5 @@
+# The old Flutter web build at /app/ was retired (app repo #275). Send old links to the App Store.
+# /app/favicon.png and /app/icons/* are still served (site pages use them).
+/app              https://apps.apple.com/us/app/juno-child-support-calculator/id6754177009  301
+/app/             https://apps.apple.com/us/app/juno-child-support-calculator/id6754177009  301
+/app/index.html   https://apps.apple.com/us/app/juno-child-support-calculator/id6754177009  301
